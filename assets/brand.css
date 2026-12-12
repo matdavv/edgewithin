@@ -66,3 +66,13 @@ h3 { font-family: var(--sans); font-weight: 600; }
 /* Button hierarchy: the header "Be a Guest" is an outline, so each page's own gold button is the one clear primary */
 nav .nav-cta { background: transparent !important; color: var(--cream, #EDE6DA) !important; border: 1px solid rgba(184,134,11,0.85) !important; }
 nav .nav-cta:hover, nav .nav-cta:focus-visible { background: rgba(184,134,11,0.16) !important; color: #fff !important; transform: none !important; }
+
+/* Footer clean-up: on phones the last column spans the row instead of leaving a gap,
+   the bottom line sits on one wrapped row, and there is no double gap under it
+   (the sticky Listen bar now slides away over the footer). */
+@media (max-width: 760px) {
+  .ft-grid > .ft-col:last-child { grid-column: 1 / -1; }
+  .ft-grid > .ft-col:last-child ul { display: flex; flex-wrap: wrap; gap: 0 24px; }
+  .ft-line { flex-direction: row; align-items: center; gap: 0 16px; padding-bottom: 8px; }
+  .ft-line > span { flex-basis: 100%; }
+}
