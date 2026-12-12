@@ -62,3 +62,7 @@ h3 { font-family: var(--sans); font-weight: 600; }
 .mobile-cta { transition: transform .25s ease; }
 .mobile-cta.cta-hidden { transform: translateY(110%); pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .mobile-cta.cta-hidden { visibility: hidden; } }
+
+/* Button hierarchy: the header "Be a Guest" is an outline, so each page's own gold button is the one clear primary */
+nav .nav-cta { background: transparent !important; color: var(--cream, #EDE6DA) !important; border: 1px solid rgba(184,134,11,0.85) !important; }
+nav .nav-cta:hover, nav .nav-cta:focus-visible { background: rgba(184,134,11,0.16) !important; color: #fff !important; transform: none !important; }
