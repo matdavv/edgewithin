@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Sponsor Edge Within · Sponsor deck</title>
+<link rel="canonical" href="https://edgewithinpodcast.com/media-kit/">
+<!-- Source for /downloads/edge-within-sponsor-deck.pdf. Print to PDF at 1280x720 (one slide per page).
+     Every number here must match /media-kit/ and come from a dated source. Last checked 16 Dec 2026. -->
+<style>
+  @font-face { font-family: 'Inter'; src: url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2'); font-weight: 400; }
+  @font-face { font-family: 'Inter'; src: url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2'); font-weight: 600 700; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('/assets/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2'); font-weight: 500; }
+  @font-face { font-family: 'Anton'; src: url('/assets/fonts/anton-wordmark.woff2') format('woff2'); }
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --bg:#0A0A0A; --card:#121212; --border:#232323; --gold:#C9971A; --cream:#EDE6DA; --muted:#A8A196; --white:#FFFFFF;
+          --sans:'Inter',system-ui,sans-serif; --serif:'Cormorant Garamond',Georgia,serif; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #000; }
+  body { font-family: var(--sans); color: var(--white); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1280px; height: 720px; position: relative; overflow: hidden; background: var(--bg); padding: 64px 80px; margin: 0 auto 24px; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+  @media print { .slide { margin: 0; } }
+  .wm { font-family: 'Anton', sans-serif; letter-spacing: 0.01em; font-size: 22px; line-height: 1; }
+  .wm .e { color: var(--gold); } .wm .w { color: var(--white); }
+  .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+  .pg { font-size: 13px; color: var(--muted); letter-spacing: 0.08em; }
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.04; letter-spacing: -0.01em; }
+  h1 { font-size: 88px; } h2 { font-size: 56px; margin-bottom: 18px; }
+  h1 em, h2 em { color: var(--gold); font-style: italic; }
+  p.lead { font-size: 21px; line-height: 1.55; color: var(--cream); max-width: 760px; }
+  .src { position: absolute; left: 80px; right: 80px; bottom: 30px; font-size: 11.5px; color: #77716a; line-height: 1.5; }
+  .grid { display: grid; gap: 18px; }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 26px 26px 24px; }
+  .stat .v { font-size: 54px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; margin-bottom: 10px; }
+  .stat .v.g { color: var(--gold); }
+  .stat .l { font-size: 16px; color: var(--muted); line-height: 1.45; }
+  /* cover */
+  .cover { padding: 0; }
+  .cover { background: radial-gradient(ellipse at 80% 40%, #1c1608 0%, var(--bg) 60%); }
+  .cover img.frame { position: absolute; right: 80px; top: 50%; transform: translateY(-50%) rotate(2deg); width: 440px; aspect-ratio: 16/9; object-fit: cover; border: 2px solid var(--gold); border-radius: 14px; box-shadow: 0 30px 80px rgba(0,0,0,0.6); }
+  .cover h1 { font-size: 80px; }
+  .cover p.lead { max-width: 600px; }
+  .cover .inner { position: relative; padding: 64px 80px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .wm { font-size: 34px; }
+  .cover .who { font-size: 16px; color: var(--muted); line-height: 1.6; }
+  .cover .who b { color: var(--cream); font-weight: 600; }
+  /* offers */
+  .offers { grid-template-columns: repeat(3, 1fr); margin-top: 8px; }
+  .offer { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px; display: flex; flex-direction: column; }
+  .offer.feat { border: 2px solid var(--gold); }
+  .offer .tag { font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; min-height: 16px; }
+  .offer h3 { font-size: 24px; font-weight: 600; margin-bottom: 8px; }
+  .offer .price { font-size: 46px; font-weight: 700; letter-spacing: -0.02em; margin: 6px 0 2px; }
+  .offer .per { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .offer ul { list-style: none; font-size: 15.5px; color: var(--cream); line-height: 1.45; }
+  .offer li { padding: 7px 0 7px 24px; position: relative; border-top: 1px solid var(--border); }
+  .offer li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+  .note { margin-top: 20px; font-size: 16px; color: var(--cream); }
+  .note b { color: var(--gold); }
+  /* steps */
+  .steps { grid-template-columns: repeat(4, 1fr); margin-top: 18px; }
+  .step { border-top: 2px solid var(--gold); padding-top: 18px; }
+  .step .n { font-family: var(--serif); font-size: 44px; color: var(--gold); line-height: 1; margin-bottom: 10px; }
+  .step h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+  .step p { font-size: 15.5px; color: var(--muted); line-height: 1.55; }
+  /* guests */
+  .guests { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .guest { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .guest img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .guest div { padding: 10px 12px 12px; font-size: 13px; color: var(--muted); }
+  .guest b { display: block; color: var(--white); font-size: 14.5px; font-weight: 600; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .bar { margin: 10px 0 14px; }
+  .bar .row { display: flex; justify-content: space-between; font-size: 16px; color: var(--cream); margin-bottom: 6px; }
+  .bar .track { height: 8px; background: #1d1d1d; border-radius: 4px; overflow: hidden; }
+  .bar .fill { height: 100%; background: var(--gold); border-radius: 4px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .chip { border: 1px solid #3a3a3a; border-radius: 999px; padding: 8px 16px; font-size: 15px; color: var(--cream); }
+  .contact a { color: var(--white); text-decoration: none; }
+  .cta-row { display: flex; gap: 18px; margin-top: 34px; }
+  .cta { display: inline-block; padding: 18px 30px; border-radius: 999px; font-size: 18px; font-weight: 600; }
+  .cta.p { background: var(--gold); color: #0A0A0A; }
+  .cta.s { border: 1px solid #4a4a4a; color: var(--white); }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="slide cover">
+  <img class="frame" src="https://i.ytimg.com/vi/KkvFVf4oTxU/maxresdefault.jpg" alt="">
+  <div class="inner">
+    <div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div>
+    <div>
+      <div class="eyebrow">Sponsor deck · 2026</div>
+      <h1>Put your product<br><em>on the table.</em></h1>
+      <p class="lead" style="margin-top:22px;">Raw, honest, long-form conversations, filmed outdoors in the Northern Rivers, NSW. Sponsor one episode or the whole season.</p>
+    </div>
+    <p class="who"><b>Mat Davenport</b>, host and producer · mat@edgewithinproductions.com · edgewithinpodcast.com</p>
+  </div>
+</section>
+
+<!-- 2. The show -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">02</div></div>
+  <div class="two">
+    <div>
+      <div class="eyebrow">The show</div>
+      <h2>Real people.<br><em>Real conversations.</em></h2>
+      <p class="lead">Edge Within is a personal growth podcast hosted by Mat Davenport. Each episode is a full, unhurried conversation about identity, fear and purpose, filmed outdoors and published on YouTube, Spotify and Apple Podcasts.</p>
+      <p class="lead" style="margin-top:16px;">Every episode is also cut into short clips for Instagram, where most new people find the show.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr 1fr;">
+      <div class="stat"><div class="v g">27</div><div class="l">Full episodes since January 2026</div></div>
+      <div class="stat"><div class="v">$0</div><div class="l">Spent on ads. All growth is organic</div></div>
+      <div class="stat"><div class="v">3</div><div class="l">Platforms: YouTube, Spotify, Apple Podcasts</div></div>
+      <div class="stat"><div class="v">4K</div><div class="l">Filmed and produced by Edge Within Productions</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Growth -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">03</div></div>
+  <div class="eyebrow">Since launch</div>
+  <h2>From zero in January<br><em>to 24.9K followers.</em></h2>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr);margin-top:26px;">
+    <div class="stat"><div class="v g">24.9K</div><div class="l">Instagram followers, from zero in Jan 2026</div></div>
+    <div class="stat"><div class="v">8.4M</div><div class="l">Reel views since launch</div></div>
+    <div class="stat"><div class="v">1.5M</div><div class="l">Views on the top reel</div></div>
+    <div class="stat"><div class="v">13,468</div><div class="l">Podcast plays and downloads</div></div>
+  </div>
+  <p class="src">Sources: followers 24,913, Metricool (Instagram), 13 Dec 2026. Reel views: @edgewithinpodcast public profile, all 211 reels added up, 15 Dec 2026. Top reel: public profile, 30 Nov 2026. Plays and downloads: Spotify for Creators, all platforms, 19 Jan to 30 Nov 2026.</p>
+</section>
+
+<!-- 4. Reach -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">04</div></div>
+  <div class="eyebrow">Instagram · last 90 days</div>
+  <h2>Your product in front of<br><em>new people, every week.</em></h2>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr);margin-top:26px;">
+    <div class="stat"><div class="v g">1.03M</div><div class="l">Accounts reached</div></div>
+    <div class="stat"><div class="v">1.8M</div><div class="l">Views</div></div>
+    <div class="stat"><div class="v">141K</div><div class="l">Likes, comments, saves and shares</div></div>
+    <div class="stat"><div class="v g">93%</div><div class="l">Of views from people who don't follow yet (last 30 days)</div></div>
+  </div>
+  <p class="lead" style="margin-top:28px;">Most of the audience is new each week, so every episode puts your brand in front of fresh eyes, not the same faces.</p>
+  <p class="src">Source: Meta Business Suite, Instagram @edgewithinpodcast, 16 Sep to 14 Dec 2026, read 16 Dec 2026: 1,030,617 accounts reached, 1,809,736 views, 140,541 content interactions. Non-follower share: 93.4% of views, 15 Nov to 14 Dec 2026.</p>
+</section>
+
+<!-- 5. Audience -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">05</div></div>
+  <div class="two">
+    <div>
+      <div class="eyebrow">The audience</div>
+      <h2>Young adults who want<br><em>the real thing.</em></h2>
+      <p class="lead">People who come for honest conversations, and who are into wellness, breathwork, personal growth, the outdoors and conscious living.</p>
+      <div class="chips"><span class="chip">Breathwork</span><span class="chip">Wellness</span><span class="chip">Personal growth</span><span class="chip">Outdoors</span><span class="chip">Conscious living</span></div>
+    </div>
+    <div>
+      <div class="bar"><div class="row"><span>Aged 23 to 44</span><b>86%</b></div><div class="track"><div class="fill" style="width:86%"></div></div></div>
+      <div class="bar"><div class="row"><span>Australia</span><b>62%</b></div><div class="track"><div class="fill" style="width:62.2%"></div></div></div>
+      <div class="bar"><div class="row"><span>Female</span><b>59%</b></div><div class="track"><div class="fill" style="width:58.6%"></div></div></div>
+      <div class="bar"><div class="row"><span>Male</span><b>36%</b></div><div class="track"><div class="fill" style="width:36.4%"></div></div></div>
+      <div class="bar"><div class="row"><span>Aged 28 to 34, the largest group</span><b>41%</b></div><div class="track"><div class="fill" style="width:41%"></div></div></div>
+      <p style="font-size:16px;color:var(--muted);margin-top:16px;">Listeners in 43 countries, led by Australia, the US, the UK and New Zealand.</p>
+    </div>
+  </div>
+  <p class="src">Source: Spotify for Creators audience breakdowns, last 30 days to 30 Nov 2026.</p>
+</section>
+
+<!-- 6. Ways to sponsor -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">06</div></div>
+  <div class="eyebrow">Sponsor an episode</div>
+  <h2 style="font-size:50px;margin-bottom:16px;">Three ways in. <em>Start with one episode.</em></h2>
+  <div class="grid offers">
+    <div class="offer">
+      <div class="tag">Entry</div>
+      <h3>On the table</h3>
+      <div class="price">A$300</div><div class="per">per episode</div>
+      <ul>
+        <li>Your product on the table, in shot through the full filmed episode</li>
+        <li>Your name and link in the show notes</li>
+      </ul>
+    </div>
+    <div class="offer">
+      <div class="tag">Add a read</div>
+      <h3>Table + 30-second read</h3>
+      <div class="price">A$600</div><div class="per">per episode</div>
+      <ul>
+        <li>Everything in On the table</li>
+        <li>A 30-second ad read by Mat, in his own words, in the episode</li>
+        <li>Your discount code in the show notes</li>
+      </ul>
+    </div>
+    <div class="offer feat">
+      <div class="tag">Best value</div>
+      <h3>Table + 60-second read</h3>
+      <div class="price">A$850</div><div class="per">per episode</div>
+      <ul>
+        <li>Everything in On the table</li>
+        <li>A 60-second ad read by Mat, with room to share how he uses it</li>
+        <li>Your discount code in the show notes</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note"><b>Book 4 episodes, save 10%.</b> All prices in AUD. No GST (not GST-registered).</p>
+</section>
+
+<!-- 7. Season partnership -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">07</div></div>
+  <div class="two">
+    <div>
+      <div class="eyebrow">Season partnership</div>
+      <h2>Be part of<br><em>every episode.</em></h2>
+      <p class="lead">For brands that want to be in every episode and on Instagram too. Lock in today's rate while the show grows.</p>
+      <p style="font-size:16px;color:var(--muted);margin-top:22px;line-height:1.6;">Also available: month to month at A$3,000 a month, or category exclusive at A$3,500 a month (no competing brand in your category, plus an extra dedicated reel each month).</p>
+    </div>
+    <div class="offer feat" style="padding:34px 32px;">
+      <div class="tag">3-month partnership</div>
+      <div class="price">A$2,500</div><div class="per">a month · A$7,500 for three months</div>
+      <ul>
+        <li>Product on the table in every filmed episode</li>
+        <li>A 60-second ad read by Mat in every episode</li>
+        <li>Featured in Instagram Reels and Stories on @edgewithinpodcast</li>
+        <li>Your link and code in the show notes</li>
+        <li>An end-of-month results report</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. How it works -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">08</div></div>
+  <div class="eyebrow">How it works</div>
+  <h2>Simple, and <em>in the show.</em></h2>
+  <div class="grid steps">
+    <div class="step"><div class="n">1</div><h3>Quick call</h3><p>A free 30-minute chat to make sure your product suits the show and its audience.</p></div>
+    <div class="step"><div class="n">2</div><h3>Send your product</h3><p>Post it to Mat with your key points, link and discount code.</p></div>
+    <div class="step"><div class="n">3</div><h3>We film</h3><p>Your product sits on the table, and Mat records the read in his own words.</p></div>
+    <div class="step"><div class="n">4</div><h3>It goes live</h3><p>The episode is published on YouTube, Spotify and Apple Podcasts, and you get the links.</p></div>
+  </div>
+  <p class="lead" style="margin-top:44px;font-size:19px;">Every read is done by Mat himself, in his own words, as part of the conversation.</p>
+</section>
+
+<!-- 9. Guests -->
+<section class="slide">
+  <div class="top"><div class="wm"><span class="e">EDGE</span><span class="w">WITHIN</span></div><div class="pg">09</div></div>
+  <div class="eyebrow">Recent episodes</div>
+  <h2 style="font-size:48px;margin-bottom:22px;">The table <em>your product sits on.</em></h2>
+  <div class="grid guests">
+    <div class="guest"><img src="https://i.ytimg.com/vi/KkvFVf4oTxU/mqdefault.jpg" alt=""><div><b>Ryan Moresby-White</b>EP 27 · Age Does Not Equal Maturity</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/x-8ISTu3rDM/mqdefault.jpg" alt=""><div><b>Johannes Egberts</b>EP 26 · The Decade of Breath</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/POvUl1EFxdk/mqdefault.jpg" alt=""><div><b>The Gathering of Men, Part 2</b>EP 25 · Grief, Fathers &amp; Brotherhood</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/42D6xuckG-o/mqdefault.jpg" alt=""><div><b>Rubia Lacerda</b>EP 24 · Born Psychic</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/-Cestx3gSgg/mqdefault.jpg" alt=""><div><b>The Gathering of Men, Part 1</b>EP 23 · Brotherhood Is The Medicine</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/QMuMqF74V-E/mqdefault.jpg" alt=""><div><b>Kathryn Nelson</b>EP 22 · From Fear to Flow</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/qbfkSKsL7Gc/mqdefault.jpg" alt=""><div><b>Ryan Barraclough</b>EP 21 · What Makes a Mature Man</div></div>
+    <div class="guest"><img src="https://i.ytimg.com/vi/pLAxT0ybFwM/mqdefault.jpg" alt=""><div><b>Heath Jones</b>EP 20 · Comfort Is the Real Enemy</div></div>
+  </div>
+</section>
+
+<!-- 10. Contact -->
+<section class="slide contact" style="justify-content:center;">
+  <div class="eyebrow">Let's talk</div>
+  <h1 style="font-size:76px;">Put your product<br><em>on the table.</em></h1>
+  <p class="lead" style="margin-top:22px;">Tell Mat about your product and which option suits you.</p>
+  <div class="cta-row">
+    <a class="cta p" href="mailto:mat@edgewithinproductions.com?subject=Sponsorship%20enquiry%3A%20Edge%20Within">mat@edgewithinproductions.com</a>
+    <a class="cta s" href="https://calendly.com/edgewithinproductions/podcast-production-chat">Book a free 30-minute call</a>
+  </div>
+  <p style="margin-top:30px;font-size:16px;color:var(--muted);">edgewithinpodcast.com/media-kit · Instagram @edgewithinpodcast · YouTube @EdgeWithinPodcast</p>
+  <div class="wm" style="position:absolute;right:80px;bottom:56px;font-size:30px;"><span class="e">EDGE</span><span class="w">WITHIN</span></div>
+</section>
+
+</body>
+</html>
