@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be a guest. Edge Within</title>
+<meta name="description" content="Apply to be a guest on Edge Within: real, raw, honest conversations with Mat Davenport in the Northern Rivers.">
+<link rel="canonical" href="https://edgewithinpodcast.com/guest/">
+<link rel="icon" href="/favicon.ico?v=4" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=4">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=4">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/brand.css?v=2">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0A0A0A; color: #EDE6DA; font-family: var(--sans); padding: 40px 24px 72px; line-height: 1.7; }
+  main { max-width: 680px; margin: 0 auto; }
+  .wordmark { display: inline-flex; text-decoration: none; line-height: 1; margin-bottom: 40px; }
+  .wm-word { font-family: 'Anton', Impact, sans-serif; font-size: 30px; text-transform: uppercase; white-space: nowrap; }
+  .wm-edge { color: #b8860b; } .wm-within { color: #fff; }
+  h1 { font-size: 34px; color: #fff; line-height: 1.2; margin-bottom: 6px; }
+  h2 { font-size: 19px; color: #fff; margin: 34px 0 10px; }
+  p, li { font-size: 16px; color: #cfc8bc; }
+  p { margin-bottom: 14px; }
+  ul { padding-left: 20px; margin-bottom: 14px; }
+  li { margin-bottom: 8px; }
+  .date { color: #8a8a8a; font-size: 14px; margin-bottom: 26px; }
+  a { color: #d9a521; }
+  a:focus-visible { outline: 2px solid #b8860b; outline-offset: 3px; }
+  form { margin-top: 26px; display: grid; gap: 16px; }
+  label { display: block; font-size: 14px; color: #fff; font-weight: 600; margin-bottom: 6px; }
+  .opt { color: #8a8a8a; font-weight: 400; }
+  input, textarea, select { width: 100%; background: #141414; border: 1px solid #2a2a2a; border-radius: 8px; padding: 12px 14px; color: #fff; font: inherit; font-size: 16px; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid #b8860b; outline-offset: 1px; border-color: #b8860b; }
+  textarea { min-height: 140px; resize: vertical; }
+  button { background: #b8860b; color: #0A0A0A; font-weight: 700; font-size: 16px; border: 0; border-radius: 6px; padding: 14px 22px; cursor: pointer; justify-self: start; }
+  button[disabled] { opacity: .6; cursor: default; }
+  .hp { position: absolute; left: -9999px; }
+  .form-msg { font-size: 16px; margin-top: 4px; }
+  .form-msg.ok { color: #e8c25a; } .form-msg.err { color: #ff8a7a; }
+</style>
+</head>
+<body>
+<main>
+  <a href="/" class="wordmark" aria-label="Edge Within" translate="no"><span class="wm-word" aria-hidden="true"><span class="wm-edge">EDGE</span><span class="wm-within">WITHIN</span></span></a>
+  <h1>Be a guest</h1>
+  <p>Edge Within is long, honest conversations about identity, fear and purpose. If you've lived something worth sharing, tell me a little about it. I read every application and reply to the ones that feel right for the show.</p>
+  <p>Most episodes are recorded in person in the Northern Rivers, NSW.</p>
+  <form id="guestForm" action="https://formspree.io/f/xzdlvjrn" method="POST" novalidate>
+    <input type="hidden" name="_subject" value="Edge Within guest application">
+    <input type="hidden" name="form" value="Podcast guest application">
+    <div><label for="g-name">Your name</label><input id="g-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
+    <div><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="150"></div>
+    <div><label for="g-link">Instagram or website <span class="opt">(optional)</span></label><input id="g-link" name="link" type="text" maxlength="200" placeholder="@yourhandle or yoursite.com"></div>
+    <div><label for="g-where">Where are you based?</label><input id="g-where" name="location" type="text" maxlength="100" required></div>
+    <div><label for="g-story">What would you want to talk about?</label><textarea id="g-story" name="story" required maxlength="3000" placeholder="The story, the lesson, or the edge you've faced."></textarea></div>
+    <div><label for="g-heard">How did you find the show? <span class="opt">(optional)</span></label><input id="g-heard" name="heard" type="text" maxlength="150"></div>
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Send my application</button>
+    <p class="form-msg" id="guestMsg" role="status" aria-live="polite"></p>
+  </form>
+  <p style="margin-top:30px">Prefer email? <a href="mailto:mat@edgewithinproductions.com?subject=Guest%20enquiry">mat@edgewithinproductions.com</a>. See how I handle your details in the <a href="/privacy/">privacy policy</a>.</p>
+  <p><a href="/">Back to the home page</a></p>
+</main>
+<script>
+(function () {
+  var f = document.getElementById('guestForm'), msg = document.getElementById('guestMsg'), btn = f.querySelector('button');
+  f.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+    btn.disabled = true; msg.className = 'form-msg'; msg.textContent = 'Sending…';
+    try {
+      var res = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } });
+      if (!res.ok) throw new Error();
+      f.reset(); msg.className = 'form-msg ok'; msg.textContent = 'Thank you. Your application is in, and I\'ll be in touch if it feels like a fit.';
+    } catch (err) {
+      msg.className = 'form-msg err'; msg.textContent = 'That didn\'t send. Please try again, or email mat@edgewithinproductions.com.';
+    }
+    btn.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>
