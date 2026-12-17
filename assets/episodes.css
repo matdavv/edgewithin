@@ -110,3 +110,9 @@ footer { background: #0D0D0D; border-top: 1px solid var(--grey3); padding: 48px 
   .btn, .ep-item a { transition: none; }
   .btn:hover, .ep-item a:hover { transform: none; }
 }
+
+/* "Want a show like this?" prompt at the end of each episode page */
+.ep-pitch { margin: 40px 0 8px; padding: 28px 26px; background: var(--card2); border: 1px solid rgba(184,134,11,0.35); border-radius: 12px; }
+.ep-pitch-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #b8860b; margin-bottom: 8px; }
+.ep-pitch h2 { font-size: 26px; margin-bottom: 10px; }
+.ep-pitch p { color: #cfcfcf; max-width: 620px; margin-bottom: 18px; }
